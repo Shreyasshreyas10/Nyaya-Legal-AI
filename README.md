@@ -89,7 +89,7 @@ graph TD
 ```bash
 # 1. Clone the repository
 git clone https://github.com/Shreyasshreyas10/Nyaya-Legal-AI.git
-cd Nyaya-Legal-AI/nyaya
+cd Nyaya-Legal-AI
 
 # 2. Set up virtual environment
 python -m venv venv

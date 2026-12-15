@@ -34,7 +34,7 @@ data/chroma_db/*
 # Processed text & individual JSON sections (can be extracted/regenerated via core.ingest)
 data/processed/*.txt
 data/processed/*_sections.json
-!data/processed/manifest.json
+data/processed/manifest.json
 !data/processed/.gitkeep
 
 # Feedback log (local user feedback)
